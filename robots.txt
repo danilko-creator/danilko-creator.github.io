@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danilko-creator.github.io/Avatar/sitemap.xml
